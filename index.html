@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charserr ="UTF-8">
+    <meta name ="viewport" content="width=device-width">
+    <link rel="stylesheet" href="registration.css">
+  <title>My First Web Page</title>
+</head>
+<body>
+
+
+<!----- form-->
+<h1>REGISTRATION FORM</h1>
+<form action="mailto:khandarepayu@gmail.com?subject=login data" method="post" enctype="text/plain">
+<label for="Name">
+First name:<input type="text" required name="NAME">
+Middle Name:<input type="text" required name="name"><br>
+Last name:<input type="text" required name="name"><br>
+<label for="email">
+email: <input type="email" required name="email">
+</label>
+<br>
+<label for="DOB">
+  DOB: <input type="date" required name="dob">
+  <br>
+  <label for="gender">
+    Gender:<input type="radio"  name="gender" value="male">male</label> <input type="radio" name="gender" value="female"> female</label><br>
+    <label for="address">
+       address:<input type="text" required name="address">
+    </label><br>
+    <label for="city"> City:</label>
+<select id="city" name="city">
+  <option value="">--Select City--</option>
+  <option value="mumbai">Mumbai</option>
+  <option value="delhi">Delhi</option>
+  <option value="pune">Pune</option>
+  <option value="nagpur">Nagpur</option>
+  <option value="nashik">Nashik</option>
+</select>
+<label for="state">
+  State:<input type="text" required name="state"> </label>
+<label for="country">
+  country : <input type="text" required name="country"></label><br>
+<label for="pincode">
+  pincode:<input type="number" pattern="[0-9]{6,6}" title="pincode must be 6 digit">
+  </label><br>
+<label for=" mobile no.">
+Mobile.no: <input type="number" required name="mobile.no"> </label><br>
+<label for="upload image">
+  uploadimage:<input type="image" required name=" image">
+  <br>
+
+<input type="submit">
+<input type="reset">
+</form>
+</body>
+</html>
